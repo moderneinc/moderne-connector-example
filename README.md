@@ -364,7 +364,7 @@ Properties no longer supported (warned, then ignored): `moderne.agent.organizati
 - **Memory**: 8 GB minimum
 - **Storage**: 10 GB minimum for LST caching (ephemeral)
 - **Network**: outbound HTTPS access to the Moderne API endpoint
-- **Java**: 21+ (provided in the Docker image)
+- **Java**: 25+ (provided in the Docker image)
 
 ## Support
 
