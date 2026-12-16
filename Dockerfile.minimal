@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21-jdk
+FROM eclipse-temurin:25-jdk
 
 RUN groupadd -r app && useradd --no-log-init -r -m -g app app
 

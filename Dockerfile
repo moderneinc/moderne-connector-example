@@ -1,5 +1,5 @@
-FROM eclipse-temurin:21-jdk
-RUN apt-get update && apt-get install -y libxml2-utils
+FROM eclipse-temurin:25-jdk
+RUN apt-get update && apt-get install -y curl libxml2-utils
 
 # Set the environment variable MODERNE_CONNECTOR_VERSION
 ARG MODERNE_CONNECTOR_VERSION
